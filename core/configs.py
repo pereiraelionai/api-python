@@ -7,7 +7,7 @@ from typing import ClassVar
 
 class Settings(BaseSettings):
     API_V1_STR: str = '/api/v1'
-    BD_URL: str = "mysql+aiomysql://python-user:486211@178.128.5.236:3306/python"
+    BD_URL: str = "mysql+aiomysql://python-user:486211@localhost:3306/python"
 
     DB_BASE_MODEL: ClassVar[DeclarativeMeta] = declarative_base()
 
